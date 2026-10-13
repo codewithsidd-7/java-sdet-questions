@@ -33,7 +33,9 @@ public class ArrayProblems {
         int[] height = {1, 8, 6, 2, 5, 4, 8, 3, 7};
         int[] numss = {1, 3, 5, 7, 9, 11, 13};
         int[] numsss = {1, 3, 5, 6};
+        String input = "Hello World Java";
         //String str = "214369811";
+        int[] dupes = {1, 2, 3, 2, 4, 1, 5};
 
 
         //System.out.println(twoSumSorted(numsarr,target));
@@ -47,7 +49,7 @@ public class ArrayProblems {
 //
         //   System.out.println(Arrays.toString(twoSumSorted(numsarr,target)));
         int[] evenOdd = {2, 1, 4, 3, 6, 9, 8, 11};
-        evenOdd(evenOdd);
+        findDuplicatesArray(dupes);
 
     }
 
@@ -568,6 +570,56 @@ public class ArrayProblems {
         }
         System.out.println(even);
         System.out.println(odd);
+    }
+
+    public static void swapWithoutThirdVar() {
+        int a = 10;
+        int b = 20;
+
+        System.out.println("Before Swapping a and b: " + a + " " + b);
+
+
+//                              a = a ^ b;
+//                              b = a ^ b;
+//                              a = a ^ b;
+        a = a + b;
+        b = a - b;
+        a = a - b;
+
+        System.out.println("Before Swapping a and b: " + a + " " + b);
+
+    }
+
+    public static void reverseWords(String input) {
+        String[] words = input.split(" ");
+        String result = "";
+
+        for (int i = 0; i < words.length; i++) {
+            String word = words[i];
+
+
+            for (int j = word.length() - 1; j >= 0; j--) {
+                result = result + word.charAt(j);
+
+            }
+            result = result + " ";
+
+        }
+
+        System.out.println(result);
+
+
+    }
+
+    public static void findDuplicatesArray(int[] dupes) {
+        for (int i = 0; i < dupes.length; i++) {
+            for (int j = i + 1; j < dupes.length; j++) {
+                if (dupes[i] == dupes[j]) {
+                    System.out.println(dupes[i]);
+                    break;
+                }
+            }
+        }
     }
 
 
