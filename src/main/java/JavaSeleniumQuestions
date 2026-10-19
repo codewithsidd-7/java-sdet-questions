@@ -1,0 +1,159 @@
+1. Core Java
+OOP concepts
+- [ ] What are the four pillars of OOP?
+- [ ] What is encapsulation? Give an example from an automation framework.
+- [ ] What is abstraction? How is it different from encapsulation?
+- [ ] What is inheritance? How do you use it in a Selenium framework?
+- [ ] What is polymorphism?
+- [ ] What is compile-time vs runtime polymorphism?
+- [ ] What is method overloading vs method overriding?
+- [ ] Can we overload the main() method?
+- [ ] Can static methods be overridden?
+- [ ] What is the difference between an interface and an abstract class?
+Strings
+- [ ] What is the difference between == and .equals()?
+- [ ] What is the Java String Pool?
+- [ ] Why are Strings immutable in Java?
+- [ ] What is the difference between String, StringBuilder and StringBuffer?
+- [ ] What happens when you concatenate Strings?
+- [ ] How do you reverse a String?
+- [ ] How do you reverse the order of words in a sentence?
+- [ ] How do you count character occurrences in a String?
+- [ ] How do you count characters while ignoring spaces?
+Variables, keywords and constructors
+- [ ] What is the difference between static and instance variables?
+- [ ] What is the static keyword?
+- [ ] What is the final keyword?
+- [ ] What is the difference between this and super?
+- [ ] What is a constructor?
+- [ ] What is a default constructor vs a parameterized constructor?
+- [ ] Can constructors be overloaded?
+- [ ] What are access modifiers in Java?
+Exception handling
+- [ ] What is an exception?
+- [ ] What is the difference between checked and unchecked exceptions?
+- [ ] What is the difference between throw and throws?
+- [ ] What is the purpose of try, catch and finally?
+- [ ] Does finally always execute?
+- [ ] What is the difference between final, finally and finalize()?
+Collections
+- [ ] What is the Java Collections Framework?
+- [ ] What is the difference between List, Set and Map?
+- [ ] What is the difference between ArrayList and LinkedList?
+- [ ] What is the difference between HashSet and HashMap?
+- [ ] How does HashMap work at a basic level?
+- [ ] Can a HashMap contain null keys and values?
+- [ ] What is the difference between HashMap and Hashtable?
+- [ ] How do you remove duplicates from an array or collection?
+Other Java topics
+- [ ] What is the difference between == and .equals() for objects?
+- [ ] What is the difference between an array and an ArrayList?
+- [ ] What are Java 8 features?
+- [ ] What are lambda expressions?
+- [ ] What are Streams in Java?
+- [ ] What is the difference between map() and filter() in Streams?
+2. Selenium WebDriver
+Locators and XPath
+- [ ] What are the different Selenium locators?
+- [ ] What is the difference between findElement() and findElements()?
+- [ ] What is the difference between absolute and relative XPath?
+- [ ] How do you write a dynamic XPath?
+- [ ] Explain XPath functions such as contains(), starts-with() and text().
+- [ ] How do you locate an element when its attributes change dynamically?
+- [ ] How do you locate a particular row or cell in a web table?
+Waits and synchronization
+- [ ] What is implicit wait?
+- [ ] What is explicit wait?
+- [ ] What is fluent wait?
+- [ ] What is the difference between implicit and explicit waits?
+- [ ] Why should Thread.sleep() generally be avoided?
+- [ ] How do you wait until an element becomes clickable?
+- [ ] How do you handle elements that appear after an API call?
+- [ ] How do you investigate flaky tests caused by synchronization?
+Browser windows, frames and alerts
+- [ ] How do you handle multiple windows or tabs?
+- [ ] What is the difference between getWindowHandle() and getWindowHandles()?
+- [ ] How do you switch to a particular tab?
+- [ ] How do you switch between frames and iframes?
+- [ ] How do you handle nested frames?
+- [ ] How do you handle JavaScript alerts, confirmations and prompts?
+- [ ] What is the difference between driver.close() and driver.quit()?
+Web elements and interactions
+- [ ] How do you handle dropdowns using the Select class?
+- [ ] How do you handle custom dropdowns?
+- [ ] What is the Actions class?
+- [ ] How do you perform mouse hover, right-click and double-click?
+- [ ] How do you perform drag and drop?
+- [ ] How do you scroll using JavaScript?
+- [ ] How do you take screenshots?
+- [ ] How do you capture screenshots when a test fails?
+- [ ] How do you handle stale elements?
+- [ ] What causes NoSuchElementException?
+- [ ] What causes ElementNotInteractableException?
+- [ ] What is the difference between isDisplayed(), isEnabled() and isSelected()?
+3. TestNG
+- [ ] What is TestNG, and why is it used?
+- [ ] Explain the TestNG annotation execution order.
+- [ ] What is the difference between @BeforeMethod and @BeforeClass?
+- [ ] What is the difference between @BeforeTest and @BeforeSuite?
+- [ ] What is the purpose of @AfterMethod?
+- [ ] What is the use of priority?
+- [ ] Can TestNG priority be zero or negative?
+- [ ] What is dependsOnMethods?
+- [ ] What happens when a dependent test fails?
+- [ ] What is @DataProvider?
+- [ ] What is parameterization in TestNG?
+- [ ] What are TestNG listeners?
+- [ ] How do you rerun failed tests?
+- [ ] How do you run tests in parallel?
+- [ ] How do you handle test failures and generate reports?
+4. Automation framework and POM
+These topics are especially important because interviewers may ask you to explain your own framework.
+- [ ] What is the Page Object Model (POM)?
+- [ ] What are the advantages of POM?
+- [ ] What is PageFactory?
+- [ ] What is the role of a BaseClass?
+- [ ] What is a DriverFactory?
+- [ ] How do you initialize and manage WebDriver?
+- [ ] How do you manage browser configuration?
+- [ ] How do you separate page classes, test classes and utilities?
+- [ ] How do you manage test data?
+- [ ] How do you manage configuration properties?
+- [ ] How do you implement logging?
+- [ ] How do you generate test reports?
+- [ ] How do you capture screenshots on failure?
+- [ ] How would you design a framework from scratch?
+- [ ] How do you make WebDriver thread-safe for parallel execution?
+- [ ] How do you reduce code duplication?
+- [ ] How do you troubleshoot flaky tests?
+Maven, Git and CI/CD
+- [ ] What is Maven?
+- [ ] What is the purpose of pom.xml?
+- [ ] What are Maven dependencies?
+- [ ] What is the Maven Surefire plugin?
+- [ ] How do you run TestNG tests through Maven?
+- [ ] How do you manage dependency conflicts?
+- [ ] What is Git, and which Git commands do you use?
+- [ ] What is CI/CD?
+- [ ] How would you execute an automation suite through a CI pipeline?
+5. API testing and SQL
+These were also included in your broader SDET interview preparation.
+API testing
+- [ ] What is API testing?
+- [ ] What is the difference between GET, POST, PUT, PATCH and DELETE?
+- [ ] What are HTTP status codes?
+- [ ] What is the difference between authentication and authorization?
+- [ ] How do you validate an API response?
+- [ ] How do you validate response headers and response time?
+- [ ] What is REST Assured?
+- [ ] How do you send a request and validate its response using REST Assured?
+- [ ] What is API chaining?
+- [ ] What is GraphQL, and how does it differ from REST?
+- [ ] How do you validate API data against a database?
+SQL
+- [ ] What is the difference between INNER JOIN and LEFT JOIN?
+- [ ] How do you find the second-highest salary?
+- [ ] How do you find customers who have never placed an order?
+- [ ] How do you find duplicate records?
+- [ ] How do you retrieve records based on a condition?
+- [ ] How do you validate database transactions during testing?

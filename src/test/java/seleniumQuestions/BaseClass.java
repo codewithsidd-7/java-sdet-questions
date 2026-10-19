@@ -13,7 +13,7 @@ public class BaseClass {
     @BeforeClass
     void setup() {
         driver = new ChromeDriver();
-        driver.get("https://qaplayground.com/practice");
+        driver.get("https://qaplayground.com/practice/tabs-windows");
         driver.manage().window().fullscreen();
        // Assert.assertTrue(driver.findElement(By.xpath("//h1[text()='Input Field Automation Practice']"))
                // .isDisplayed());
